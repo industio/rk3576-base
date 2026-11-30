@@ -1,0 +1,15 @@
+external/libmali/
+external/rknn-toolkit2/
+external/rknpu2/
+external/camera_engine_rkaiq/IspFec/src/gen_mesh/android/
+tools/linux/PinDebug/pin_debug_tool_v1.11_for_linux.tar
+
+rkbin/
+u-boot/
+kernel-6.1/
+rtos/
+buildroot/
+debian/
+ubuntu/
+
+output/
